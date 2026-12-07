@@ -1,0 +1,9 @@
+{"jsonrpc": "2.0", "id": 1, "result": {"protocolVersion": "2025-11-25", "capabilities": {"tools": {}}, "serverInfo": {"name": "kame-mapper-racket-mcp", "version": "0.1.0"}}}
+{"jsonrpc": "2.0", "id": 2, "result": {"tools": [{"name": "kame_command", "description": "Run a small, explicitly supported kame-mapper command.", "inputSchema": {"type": "object", "properties": {"command": {"type": "string", "description": "Command name. Extend the allowlist in run-kame-command."}}, "required": ["command"], "additionalProperties": false}}]}}
+{"jsonrpc": "2.0", "id": 3, "result": {"content": [{"type": "text", "text": "Supported commands: help, status"}]}}
+{"jsonrpc": "2.0", "id": 4, "result": {"content": [{"type": "text", "text": "kame-mapper is ready"}]}}
+{"jsonrpc": "2.0", "id": 5, "result": {"content": [{"type": "text", "text": "kame_command: unsupported command: bogus"}], "isError": true}}
+{"jsonrpc": "2.0", "id": 6, "result": {}}
+{"jsonrpc": "2.0", "id": 7, "error": {"code": -32601, "message": "Method not found: resources/list"}}
+{"jsonrpc": "2.0", "id": null, "error": {"code": -32700, "message": "Parse error"}}
+{"jsonrpc": "2.0", "id": 8, "result": {"content": [{"type": "text", "text": "kame_command: 'command' must be a string"}], "isError": true}}
